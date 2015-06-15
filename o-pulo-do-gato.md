@@ -1,0 +1,1 @@
+O professor não informou em sala de aula mas, nosso sábio ancião observou que alguns testes verificam se as variáveis foram iniciadas. Para solucionar isso só precisamos colocar cada variável igual a ZERO.
